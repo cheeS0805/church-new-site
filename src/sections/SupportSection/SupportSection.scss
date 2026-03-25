@@ -1,0 +1,84 @@
+@use '../../styles/utils/variables' as vars;
+
+.support-section {
+    background-color: vars.$color-dark-accent;
+    padding: 0;
+    width: 100%;
+    min-height: 426.2px;
+    display: flex;
+    align-items: center;
+
+    &__container {
+        max-width: 1520.8px;
+        margin: 0 auto;
+        padding: 0 130px;
+        width: 100%;
+    }
+
+    &__wrapper {
+        width: 100%;
+        min-height: 426.2px;
+        display: flex;
+        align-items: center;
+    }
+
+    &__grid {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        width: 100%;
+    }
+
+    &__content {
+        flex: 1;
+        max-width: 750px;
+        text-align: left;
+        color: vars.$color-white;
+    }
+
+    &__title {
+        font-size: 62px;
+        font-weight: vars.$weight-extrabold;
+        line-height: 1.2;
+        color: vars.$color-white;
+        margin: 0 0 15px;
+        text-transform: none;
+        max-width: 800px;
+    }
+
+    &__description {
+        font-size: 22px;
+        line-height: 1.5;
+        color: vars.$color-white;
+        margin: 0;
+        font-weight: vars.$weight-bold;
+    }
+
+    &__action {
+        flex-shrink: 0;
+    }
+
+    &__button {
+        display: inline-block;
+        padding: 15px 40px;
+        background-color: vars.$color-accent;
+        color: vars.$color-btn;
+        font-size: 13px;
+        font-weight: vars.$weight-bold;
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        white-space: nowrap;
+        cursor: pointer;
+        border: none;
+
+        &:hover {
+            background-color: vars.$color-bg-verse;
+            color: vars.$color-white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+    }
+}

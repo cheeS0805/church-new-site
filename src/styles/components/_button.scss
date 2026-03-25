@@ -1,0 +1,54 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; 
+    font-weight: $weight-book;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &--header {
+        background-color: $color-accent;
+        color: $color-white;
+        padding: 15px 40px;
+        align-items: center;
+        font-size: 13px;
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+        &:hover {
+            transform: scale(1.1); 
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+    }
+
+    &--primary {
+        padding: 15px 40px;
+        background-color: $color-accent;
+        color: $color-btn;
+
+        &:hover {
+            background-color: $color-dark-accent;
+            color: $color-white;
+        }
+    }
+
+    &--outline {
+        background-color: $color-white;
+        padding: 15px 40px;
+        color:$color-btn;
+    }
+
+    &:hover {
+        background-color: $color-dark-accent;
+        color: $color-white;
+    }
+
+    &__icon {
+        width: 13;
+        height: 13px;
+        fill: currentColor;
+        display: block;
+    }
+}

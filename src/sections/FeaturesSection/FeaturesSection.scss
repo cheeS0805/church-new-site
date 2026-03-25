@@ -1,0 +1,111 @@
+@use '../../styles/utils/variables' as vars;
+
+.features-section {
+    background-color: vars.$color-bg-features;
+    padding: 120px 0;
+    text-align: center;
+    color: vars.$color-white;
+
+    &__container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    &__title {
+        font-size: 62px;
+        margin-bottom: 50px;
+        letter-spacing: -1px;
+        line-height: 1.1;
+        font-weight: vars.$weight-extrabold;
+        color: vars.$color-info-features;
+    }
+
+    &__description {
+        font-size: 20px;
+        line-height: 1.6;
+        font-weight: vars.$weight-bold;
+        margin: 0 auto 50px;
+        color: vars.$color-info-features;
+    }
+
+    &__subtitle {
+        font-size: 22px;
+        font-weight: vars.$weight-bold;
+        margin-bottom: 60px;
+        color: vars.$color-info-features;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        gap: 150px;
+        flex-wrap: nowrap;
+        align-items: flex-end;
+    }
+
+    &__card {
+        width: 295px;
+        background-color: vars.$color-card-blue;
+        padding: 35px 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-start;
+        text-align: left;
+        box-sizing: border-box;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        text-decoration: none;
+        color: inherit;
+
+        &:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+    }
+
+    &__card--left {
+        height: 153px;
+        // margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    &__card--center {
+        height: 208px;
+        // margin: 0 auto;
+    }
+
+    &__card--right {
+        height: 208px;
+        // margin-left: auto;
+    }
+
+    &__card-title {
+        font-size: 42px;
+        font-weight: vars.$weight-bold;
+        margin-bottom: 8px;
+        line-height: 1.1;
+        color: vars.$color-white;
+        transition: color 0.3s ease;
+        cursor: pointer;
+        text-align: left;
+        align-self: flex-start;
+
+        &:hover {
+            color: vars.$color-features-accent;
+        }
+    }
+
+    &__card-text {
+        font-size: 16px;
+        font-weight: vars.$weight-bold;
+        letter-spacing: 1px;
+        margin: 0;
+        color: vars.$color-white;
+        opacity: 0.95;
+        text-align: left;
+        align-self: flex-start;
+    }
+}

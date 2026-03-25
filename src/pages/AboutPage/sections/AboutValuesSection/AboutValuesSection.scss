@@ -1,0 +1,182 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.about-values {
+    padding: 80px 0;
+    background-color: vars.$color-white;
+    margin: 0;
+
+    &__container {
+        max-width: 1520.8px;
+        margin: 0 auto;
+        padding: 0 200px;
+    }
+
+    &__main-title {
+        font-size: 32px;
+        font-weight: vars.$weight-bold;
+        color: vars.$color-btn;
+        margin: 0 auto 60px;
+        text-align: center;
+        line-height: 1.4;
+        max-width: 800px;
+        font-family: vars.$font-main;
+    }
+
+    &__columns {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+    }
+
+    &__left {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+
+    &__church {
+        position: relative;
+
+        &-text {
+            font-size: 48px;
+            font-weight: vars.$weight-extrabold;
+            color: vars.$color-accent;
+            font-family: vars.$font-main;
+            line-height: 1.2;
+            display: block;
+            text-transform: uppercase;
+
+            &::after {
+                content: '';
+                position: absolute;
+                top: 0;
+                right: -30px;
+                width: 2px;
+                height: 100%;
+                background: linear-gradient(180deg, transparent, vars.$color-accent, vars.$color-btn, transparent);
+            }
+        }
+    }
+
+    &__right {
+        width: 100%;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        max-width: 467.99px;
+    }
+
+    &__item {
+        width: 100%;
+        border-bottom: 1px solid rgba(vars.$color-btn, 0.2);
+
+        &:last-child {
+            border-bottom: none;
+        }
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        min-height: 84.6px;
+        box-sizing: border-box;
+
+        &:hover {
+            background-color: rgba(vars.$color-accent, 0.05);
+            padding-left: 10px;
+        }
+
+        .about-values__title {
+            color: vars.$color-dark-accent;
+        }
+    }
+
+    &__title {
+        font-size: 24px;
+        font-weight: vars.$weight-bold;
+        color: vars.$color-accent;
+        margin: 0;
+        font-family: vars.$font-main;
+        transition: color 0.3s ease;
+    }
+
+    &__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 32px;
+        border: 2px solid vars.$color-btn;
+        border-radius: 6px;
+        color: vars.$color-btn;
+        font-size: 20px;
+        font-weight: vars.$weight-bold;
+        transition: all 0.3s ease;
+
+        .about-values__header:hover & {
+            border-color: vars.$color-accent;
+            color: vars.$color-accent;
+            transform: rotate(90deg);
+        }
+    }
+
+    &__description {
+        padding: 0 20px 20px 20px;
+        animation: slideDown 0.3s ease;
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: vars.$color-black;
+            font-family: vars.$font-main;
+            margin: 0;
+            padding: 15px;
+            background-color: rgba(vars.$color-accent, 0.03);
+            border-radius: 8px;
+            border-left: 3px solid vars.$color-accent;
+        }
+    }
+
+    &__footer {
+        margin-top: 60px;
+
+        &-text {
+            font-size: 18px;
+            font-weight: vars.$weight-bold;
+            color: vars.$color-btn;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            position: relative;
+            display: inline-block;
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: -10px;
+                left: 0;
+                width: 100%;
+                height: 2px;
+                background: linear-gradient(90deg, vars.$color-accent, vars.$color-btn);
+            }
+        }
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

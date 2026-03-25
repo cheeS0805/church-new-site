@@ -1,0 +1,208 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.about-mission {
+    padding: 80px 0;
+    background-color: vars.$color-white;
+    position: relative;
+
+    &__outer {
+        max-width: 1521px;
+        margin: 0 auto;
+        padding: 0 40px;
+        width: 100%;
+    }
+
+    &__inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        min-height: 337px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        position: relative;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: -40px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, vars.$color-accent, vars.$color-btn, transparent);
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: -40px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, vars.$color-btn, vars.$color-accent, transparent);
+        }
+    }
+
+    &__row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        min-height: 159px;
+        position: relative;
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 2px;
+            height: 80%;
+            background: linear-gradient(180deg, transparent, vars.$color-accent, vars.$color-btn, transparent);
+        }
+
+        &:first-child::before {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 10%;
+            width: 80%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, vars.$color-accent, vars.$color-btn, transparent);
+        }
+    }
+
+    &__card {
+        width: 100%;
+        max-width: 630px;
+        min-height: 159px;
+        box-sizing: border-box;
+        position: relative;
+        overflow: hidden;
+
+        &--title {
+            padding: 20px 0;
+            position: relative;
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 4px;
+                background: linear-gradient(90deg, vars.$color-accent, vars.$color-btn);
+                border-radius: 2px;
+                box-shadow: 0 2px 10px rgba(vars.$color-accent, 0.3);
+            }
+
+            &::before {
+                content: '';
+                position: absolute;
+                bottom: -2px;
+                left: 10%;
+                width: 80%;
+                height: 1px;
+                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+                z-index: 1;
+            }
+
+            &:nth-child(1)::after {
+                background: linear-gradient(90deg, vars.$color-accent, vars.$color-dark-accent);
+            }
+
+            &:nth-child(2)::after {
+                background: linear-gradient(90deg, vars.$color-btn, vars.$color-brown-bg);
+            }
+        }
+
+        &--text {
+            padding: 25px;
+            background: linear-gradient(135deg, #f9f9f9, vars.$color-white);
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            position: relative;
+            border: 1px solid rgba(vars.$color-accent, 0.1);
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 30px;
+                height: 30px;
+                border-top: 2px solid rgba(vars.$color-accent, 0.3);
+                border-left: 2px solid rgba(vars.$color-accent, 0.3);
+                border-radius: 8px 0 0 0;
+            }
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                right: 0;
+                width: 30px;
+                height: 30px;
+                border-bottom: 2px solid rgba(vars.$color-btn, 0.3);
+                border-right: 2px solid rgba(vars.$color-btn, 0.3);
+                border-radius: 0 0 8px 0;
+            }
+
+            &:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 10px 30px rgba(vars.$color-accent, 0.15);
+                border-color: rgba(vars.$color-accent, 0.2);
+
+                &::before {
+                    border-color: vars.$color-accent;
+                }
+
+                &::after {
+                    border-color: vars.$color-btn;
+                }
+            }
+        }
+    }
+
+    &__heading {
+        font-size: 48px;
+        font-weight: vars.$weight-bold;
+        background: linear-gradient(135deg, vars.$color-accent, vars.$color-dark-accent);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-family: vars.$font-main;
+        margin: 0;
+        line-height: 1.2;
+        position: relative;
+        display: inline-block;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    &__paragraph {
+        font-size: 18px;
+        line-height: 1.6;
+        color: vars.$color-black;
+        font-family: vars.$font-main;
+        margin: 0;
+        position: relative;
+        z-index: 1;
+    }
+}
+
+@keyframes glow {
+    0% {
+        opacity: 0.5;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.5;
+    }
+}
+
+.about-mission__card--title::after {
+    animation: glow 3s infinite;
+}

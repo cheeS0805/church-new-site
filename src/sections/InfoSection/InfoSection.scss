@@ -1,0 +1,134 @@
+@use '../../styles/utils/variables' as vars;
+
+.info-section {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    min-height: 100vh;
+
+    &__content {
+        flex: 0 0 55%;
+        background-color: vars.$color-white;
+        padding: 70px 30px 80px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        width: 836.44px;
+        height: 820px;
+        max-width: 836.44px;
+        min-width: 836.44px;
+    }
+
+    &__sidebar {
+        flex: 0 0 45%;
+        background-color: vars.$color-bg-verse;
+        color: vars.$color-white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 80px 50px;
+        box-sizing: border-box;
+        height: 820px;
+        min-height: 820px;
+        max-height: 820px;
+    }
+
+    &__label {
+        color: vars.$color-accent;
+        font-size: 14px;
+        font-weight: vars.$weight-bold;
+        letter-spacing: 2px;
+        margin-bottom: 60px;
+        text-transform: uppercase;
+    }
+
+    &__title {
+        font-family: vars.$font-main;
+        font-size: 38px;
+        font-weight: 400;
+        color: vars.$color-info-features;
+        line-height: 1.4;
+        margin-bottom: 60px;
+    }
+
+    &__row {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 40px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding-bottom: 20px;
+    }
+
+    &__heading {
+        color: vars.$color-btn;
+        font-size: 22px;
+        font-weight: 700;
+        text-transform: uppercase;
+        flex: 1;
+        margin: 0;
+    }
+
+    &__text {
+        flex: 1.5;
+        font-size: 18px;
+        line-height: 1.6;
+        margin: 0;
+        color: vars.$color-white;
+
+        p {
+            margin: 0 0 10px 0;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li {
+                margin-bottom: 8px;
+            }
+        }
+    }
+
+    &__events {
+        margin-top: 20px;
+    }
+
+    &__event-title {
+        font-family: vars.$font-main;
+        font-size: 62px;
+        font-weight: vars.$weight-extrabold;
+        margin: 40px 0 30px;
+        line-height: 1;
+        color: vars.$color-white;
+    }
+
+    &__event-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 0;
+        font-size: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+        &:last-child {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    }
+
+    &__date {
+        font-weight: vars.$weight-bold;
+        color: vars.$color-white;
+    }
+
+    &__event-description {
+        color: vars.$color-white;
+    }
+}

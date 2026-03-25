@@ -1,0 +1,72 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.join-expect {
+    padding: 0;
+    width: 100%;
+
+    &__outer {
+        max-width: 1521px;
+        margin: 0 auto;
+        padding: 0 40px;
+        width: 100%;
+    }
+
+    &__container {
+        max-width: 1280px;
+        margin: 0 80px;
+        padding: 120px 0;
+        width: auto;
+    }
+
+    &__title {
+        font-size: 62px;
+        font-weight: vars.$weight-bold;
+        color: vars.$color-btn;
+        text-align: center;
+        margin-bottom: 60px;
+        line-height: 1.2;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        max-width: 1280px;
+    }
+
+    &__item {
+        padding: 20px;
+        min-height: 139px;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: flex-start;
+
+        &:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-color: vars.$color-accent;
+        }
+    }
+
+    &__number {
+        font-size: 50px;
+        font-weight: vars.$weight-book;
+        color: vars.$color-black;
+        line-height: 1;
+        min-width: 50px;
+        text-align: left;
+        ;
+    }
+
+    &__text {
+        font-size: 18px;
+        line-height: 1.5;
+        color: vars.$color-black;
+        letter-spacing: 0, 5px;
+        margin: 0;
+        flex: 1;
+        font-weight: vars.$weight-book;
+    }
+}

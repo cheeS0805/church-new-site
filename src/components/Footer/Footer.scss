@@ -1,0 +1,125 @@
+@use '../../styles/utils/variables' as vars;
+
+.footer {
+    background: linear-gradient(to bottom, #756659 0%, #bca98f 100%);
+    padding: 80px 0 0;
+    width: 100%;
+
+    &__container {
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        width: 100%;
+    }
+
+    &__content {
+        max-width: 1020px;
+        margin: 0 auto 60px;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    &__title {
+        font-size: 42px;
+        font-weight: vars.$weight-extrabold;
+        color: vars.$color-btn;
+        margin-bottom: 15px;
+        line-height: 1.2;
+    }
+
+    &__description {
+        font-size: 18px;
+        line-height: 1.6;
+        color: vars.$color-black;
+        opacity: 0.9;
+        max-width: 1020px;
+        margin: 0 auto;
+        font-weight: vars.$weight-bold;
+    }
+
+    &__social {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 60px;
+        padding: 0 20px;
+    }
+
+    &__social-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        border-radius: 20%;
+        background-color: #262626;
+        transition: all 0.3s ease;
+
+        &--facebook {
+            background-color: vars.$color-fb;
+        }
+
+        &--instagram {
+            background: vars.$color-insta;
+        }
+
+        &--youtube {
+            background-color: vars.$color-yt;
+        }
+
+        &:hover {
+            transform: scale(1.1);
+        }
+    }
+
+    &__social-icon {
+        width: 25px;
+        height: 25px;
+        filter: brightness(0) invert(1);
+        transition: fill 0.3s ease;
+
+        .footer__social-link:hover & {
+            fill: vars.$color-white;
+        }
+    }
+
+    &__gallery {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__gallery-item {
+        width: 253.46px;
+        height: 253.46px;
+        flex-shrink: 0;
+        overflow: hidden;
+        background-color: vars.$color-black;
+    }
+
+    &__gallery-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    &__copyright {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 30px 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+
+        p {
+            font-size: 14px;
+            color: vars.$color-white;
+            opacity: 0.8;
+            margin: 0;
+        }
+    }
+}

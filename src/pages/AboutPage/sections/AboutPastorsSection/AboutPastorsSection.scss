@@ -1,0 +1,35 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.about-pastors {
+    padding: 100px 0 120px 0;
+    background-color: vars.$color-white;
+
+    &__container {
+        max-width: 1520.8px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    &__title {
+        font-size: 48px;
+        font-weight: vars.$weight-bold;
+        text-align: center;
+        margin-bottom: 20px;
+        color: vars.$color-btn;
+    }
+
+    &__description {
+        font-size: 18px;
+        line-height: 1.6;
+        text-align: center;
+        color: #666;
+        max-width: 800px;
+        margin: 0 auto 60px;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+}

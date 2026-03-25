@@ -1,0 +1,13 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.contact-footer {
+    background-color: vars.$color-btn;
+    padding: 20px 0;
+    text-align: center;
+
+    p {
+        color: vars.$color-white;
+        font-size: 14px;
+        margin: 0;
+    }
+}

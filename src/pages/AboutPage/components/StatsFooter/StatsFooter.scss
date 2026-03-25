@@ -1,0 +1,51 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.stats-footer {
+    background-color: #BCA98F;
+    width: 100%;
+    max-width: 1520.8px;
+    padding: 10px 0;
+    height: 202px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+
+    &__container {
+        width: 100%;
+        max-width: 1520.8px;
+        margin: 0 auto;
+    }
+
+    &__grid {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 10px 20px;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px 15px;
+    }
+
+    &__number {
+        font-size: 40px;
+        font-weight: vars.$weight-book;
+        color: vars.$color-black;
+        line-height: 1.2;
+        margin-bottom: 8px;
+    }
+
+    &__label {
+        font-size: 16px;
+        font-weight: vars.$weight-extrabold;
+        color: vars.$color-black;
+        font-family: 'Nexa', sans-serif;
+        letter-spacing: 1px;
+    }
+}

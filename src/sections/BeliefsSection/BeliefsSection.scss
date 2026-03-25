@@ -1,0 +1,99 @@
+@use '../../styles/utils/variables' as vars;
+
+.beliefs-section {
+    background-color: vars.$color-features-accent;
+    padding: 100px 0;
+
+    &__container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    &__grid {
+        display: flex;
+        align-items: center;
+        gap: 60px;
+    }
+
+    &__wrapper {
+        flex: 1;
+        max-width: 542px;
+        padding: 40px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    &__top {
+        text-align: left;
+        padding-left: 40px;
+    }
+
+    &__label {
+        font-size: 14px;
+        font-weight: vars.$weight-extrabold;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+        display: block;
+        color: vars.$color-white;
+    }
+
+    &__title {
+        font-size: 62px;
+        font-weight: vars.$weight-extrabold;
+        line-height: 1.2;
+        color: vars.$color-white;
+        max-width: 500px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    &__bottom {
+        text-align: left;
+        padding-left: 220px;
+    }
+
+    &__description {
+        font-size: 18px;
+        line-height: 1.6;
+        margin-bottom: 30px;
+        color: vars.$color-white;
+        opacity: 0.9;
+        max-width: 400px;
+    }
+
+    &__button {
+        display: inline-block;
+        padding: 15px 40px;
+        background-color: vars.$color-white;
+        color: vars.$color-btn;
+        font-size: 13px;
+        font-weight: vars.$weight-bold;
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+
+        &:hover {
+            background-color: vars.$color-accent;
+            color: vars.$color-white;
+        }
+    }
+
+    &__image {
+        flex: 1;
+    }
+
+    &__img {
+        width: 100%;
+        max-width: 635px;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        display: block;
+        margin-left: auto;
+    }
+}

@@ -1,0 +1,116 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.about-core-values {
+    padding: 100px 0;
+    background-color: vars.$color-sidebar;
+    width: 100%;
+    text-align: center;
+
+    &__container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    &__title {
+        font-size: 62px;
+        font-weight: vars.$weight-extrabold;
+        color: vars.$color-white;
+        margin-bottom: 20px;
+        line-height: 1.2;
+    }
+
+    &__description {
+        font-size: 18px;
+        line-height: 1.6;
+        color: vars.$color-white;
+        margin: 0 auto 50px;
+        max-width: 1140px;
+        opacity: 0.9;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    &__item {
+        border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 0;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+            padding-left: 10px;
+
+            .about-core-values__heading {
+                color: vars.$color-accent;
+            }
+        }
+    }
+
+    &__heading {
+        font-size: 28px;
+        font-weight: vars.$weight-book;
+        color: vars.$color-white;
+        margin: 0;
+        transition: color 0.3s ease;
+    }
+
+    &__icon {
+        font-size: 24px;
+        color: vars.$color-white;
+        font-weight: vars.$weight-bold;
+        width: 30px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+
+        .about-core-values__header:hover & {
+            color: vars.$color-accent;
+            transform: rotate(90deg);
+        }
+    }
+
+    &__content {
+        padding: 0 0 20px 0;
+        animation: slideDown 0.3s ease;
+    }
+
+    &__text {
+        font-size: 16px;
+        line-height: 1.6;
+        color: vars.$color-white;
+        margin: 0;
+        padding: 20px;
+        background-color: rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        border-left: 3px solid vars.$color-accent;
+        ;
+        opacity: 0.9;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

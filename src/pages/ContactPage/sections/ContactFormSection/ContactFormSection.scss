@@ -1,0 +1,156 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.contact-form-section {
+    margin-bottom: 60px;
+
+    &__row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: start;
+    }
+
+    &__image-col {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    &__image {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        display: block;
+    }
+
+    &__join-button {
+        display: inline-block;
+        width: 100%;
+        padding: 15px 30px;
+        background-color: vars.$color-accent;
+        color: vars.$color-btn;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: vars.$weight-book;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        text-align: center;
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border-radius: 4px;
+        box-sizing: border-box;
+
+        &:hover {
+            color: vars.$color-white;
+            background-color: vars.$color-dark-accent;
+        }
+    }
+
+    &__form-col {
+        padding-left: 20px;
+    }
+
+    &__title {
+        font-size: 62px;
+        font-weight: vars.$weight-bold;
+        color: vars.$color-btn;
+        margin-bottom: 40px;
+        line-height: 1.2;
+    }
+
+    &__description {
+        font-size: 18px;
+        line-height: 1.6;
+        color: vars.$color-black;
+        margin: 0 0 27px;
+        padding-bottom: 20px;
+    }
+
+    &__field {
+        margin-bottom: 25px;
+    }
+
+    &__label {
+        display: block;
+        font-size: 14px;
+        font-weight: vars.$weight-bold;
+        color: vars.$color-btn;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+        letter-spacing: 1px
+    }
+
+    &__input {
+        width: 100%;
+        padding: 12px 0;
+        border: none;
+        border-bottom: 1px solid vars.$color-border;
+        background: transparent;
+        font-size: 16px;
+
+        &:focus {
+            outline: none;
+            border-bottom-color: vars.$color-accent;
+        }
+
+        &.error {
+            border-bottom-color: vars.$color-black;
+        }
+    }
+
+    &__textarea {
+        width: 100%;
+        padding: 16px 25px;
+        border: 1px solid vars.$color-border;
+        border-radius: 4px;
+        background-color: vars.$color-white;
+        font-size: 16px;
+        resize: vertical;
+
+        &:focus {
+            outline: none;
+            border-color: vars.$color-accent;
+        }
+    }
+
+    &__error {
+        color: vars.$color-error;
+        background-color: vars.$color-bg-error;
+        font-size: 12px;
+        margin-top: 5px;
+        padding: 2px 10px;
+        border-radius: 3px;
+    }
+
+    &__counter {
+        text-align: right;
+        font-size: 12px;
+        color: vars.$color-counter;
+        margin-top: 8px;
+    }
+
+    &__submit {
+        width: 245px;
+        padding: 15px 40px;
+        background-color: vars.$color-accent;
+        color: vars.$color-btn;
+        border: none;
+        font-size: 13px;
+        font-weight: vars.$weight-book;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 20px;
+        border-radius: 0;
+
+        &:hover {
+            color: vars.$color-white;
+            background-color: vars.$color-dark-accent;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+    }
+}

@@ -1,0 +1,52 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.about-video {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+
+    &__wrapper {
+        position: relative;
+        width: 100%;
+        max-width: 1520.8px;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    &__thumbnail {
+        width: 100%;
+        height: auto;
+        display: block;
+        aspect-ratio: 1520.8 / 651.76;
+    }
+
+    &__play-button {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80px;
+        height: 80px;
+        background-color: rgba(65, 126, 163, 0.9);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        cursor: pointer;
+
+        &:hover {
+            background-color: vars.$color-accent;
+            transform: translate(-50%, -50%) scale(1.1);
+            box-shadow: 0 0 30px rgba(65, 126, 163, 0.5);
+        }
+    }
+
+    &__play-icon {
+        width: 40px;
+        height: 40px;
+        color: vars.$color-white;
+        display: block;
+        margin: 0;
+    }
+}

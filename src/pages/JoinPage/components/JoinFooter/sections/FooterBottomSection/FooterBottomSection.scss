@@ -1,0 +1,25 @@
+@use '../../../../../../styles/utils/variables' as vars;
+
+.footer-bottom {
+    background-color: vars.$color-btn;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    &__container {
+        max-width: 1520.8px;
+        margin: 0 auto;
+        padding: 30px 20px;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    &__copyright {
+        font-size: 16px;
+        color: vars.$color-white;
+        margin: 0;
+        line-height: 1.5;
+        letter-spacing: 0.3px;
+    }
+}

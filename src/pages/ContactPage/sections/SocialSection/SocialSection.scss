@@ -1,0 +1,76 @@
+@use '../../../../styles/utils/variables' as vars;
+
+.social-section {
+    background-color: transparent;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+
+    &__container {
+        max-width: 1520.8px;
+        margin: 0 auto;
+        padding: 0 20px;
+        max-height: 85px;
+        height: 85px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    &__title {
+        font-size: 36px;
+        font-weight: vars.$weight-bold;
+        color: vars.$color-btn;
+        margin-bottom: 40px;
+        text-align: center;
+        display: none;
+    }
+
+    &__social {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 0;
+        max-width: 1280px;
+        padding: 15px;
+        align-self: flex-end;
+    }
+
+    &__social-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        border-radius: 20%;
+        background-color: #262626;
+        transition: all 0.3s ease;
+
+        &--facebook {
+            background-color: vars.$color-fb;
+        }
+
+        &--instagram {
+            background: vars.$color-insta;
+        }
+
+        &--youtube {
+            background-color: vars.$color-yt;
+        }
+
+        &:hover {
+            transform: scale(1.1);
+        }
+    }
+
+    &__social-icon {
+        width: 25px;
+        height: 25px;
+        filter: brightness(0) invert(1);
+        transition: fill 0.3s ease;
+
+        .social-section__social-link:hover & {
+            fill: vars.$color-white;
+        }
+    }
+}

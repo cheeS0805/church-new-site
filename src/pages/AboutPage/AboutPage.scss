@@ -1,0 +1,27 @@
+@use '../../styles/utils/variables' as vars;
+
+.about-page {
+    min-height: 100vh;
+    background-color: vars.$color-white;
+
+    >* {
+        margin-bottom: 40px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    >.about-video {
+        margin-bottom: 0;
+    }
+
+    >.about-join {
+        margin-bottom: 0;
+    }
+
+    >.stats-footer {
+        margin-bottom: 0;
+    }
+
+}
